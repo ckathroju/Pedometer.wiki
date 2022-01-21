@@ -1,1 +1,1 @@
-Click [here](Welcome to our Wiki!) to get access to our Wiki.
+Click here to get access to our Wiki.
