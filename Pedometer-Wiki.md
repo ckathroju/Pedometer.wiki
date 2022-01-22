@@ -19,7 +19,7 @@
 | 35 | As a user, I want to toggle between graphs, so that I can compare multiple habits at once. | Complete |
 
 
-# Tech Stories
+# Technical Stories
 | Tech Stories | Description | Status |
 | ------ | ------ | ------ |
 | 6 (T1) | Port code base into React Native. | Complete |
@@ -29,3 +29,6 @@
 | 10 (T5) | Use third-party email API to have email verification on signup. | Complete |
 | 36 (T6) | Watch YouTube videos on React Native. | Complete |
 | 37 (T7) | Set up everyone's React Native/Expo environment. | Complete |
+
+
+# Images
