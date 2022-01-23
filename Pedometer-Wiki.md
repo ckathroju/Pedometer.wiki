@@ -33,3 +33,7 @@
 
 # Images
 https://drive.google.com/drive/folders/1DNWnFCFeGsx9UDEfjVuF9iYbAKbonjLp?usp=sharing
+
+
+# Presentation
+https://docs.google.com/presentation/d/10Qcjb8adWGT3JawGuzaJMwjpNBfcN9UJXSkbHGB5s5U/edit?usp=sharing
